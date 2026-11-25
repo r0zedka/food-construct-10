@@ -1,0 +1,145 @@
+/* Кастомные стили лендинга: только то, чего нет в Bootstrap */
+:root {
+  --brand: #ff6347;
+  --brand-dark: #e5533a;
+  --cream: #fbf6ef;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  color: #1a1a1a;
+}
+
+/* Плавная прокрутка к якорям и отступ под закреплённую навигацию */
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 70px;
+}
+
+.text-brand {
+  color: var(--brand);
+}
+
+.bg-cream {
+  background-color: var(--cream);
+}
+
+/* Фирменная кнопка (используем CSS-переменные Bootstrap) */
+.btn-brand {
+  --bs-btn-color: #ffffff;
+  --bs-btn-bg: var(--brand);
+  --bs-btn-border-color: var(--brand);
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: var(--brand-dark);
+  --bs-btn-hover-border-color: var(--brand-dark);
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-active-bg: var(--brand-dark);
+  --bs-btn-active-border-color: var(--brand-dark);
+}
+
+.navbar .nav-link:hover {
+  color: var(--brand);
+}
+
+.eyebrow {
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brand);
+}
+
+.hero {
+  background: linear-gradient(180deg, var(--cream) 0%, #ffffff 100%);
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.stat {
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.section-head {
+  max-width: 640px;
+}
+
+.feature-card {
+  border: 1px solid #eee3d6;
+  border-radius: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.feature-number {
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--brand);
+}
+
+.step-circle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: var(--brand);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.dish-card {
+  overflow: hidden;
+  border: 1px solid #eee3d6;
+  border-radius: 20px;
+}
+
+.dish-card .card-img-top {
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.cta {
+  background-color: var(--brand);
+}
+
+.cta-text {
+  font-size: 1.15rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.contact-label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #8a8a8a;
+}
+
+.contact-link {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #1a1a1a;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+a.contact-link:hover {
+  color: var(--brand);
+}
