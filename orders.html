@@ -26,7 +26,12 @@
   <main>
     <section class="orders-section">
       <h2>История заказов</h2>
-      <p class="orders-message" id="orders-message">Загрузка заказов…</p>
+      <form id="orders-access-form" class="form-actions">
+        <label for="orders-key">API-ключ из СДО</label>
+        <input id="orders-key" class="modal-input" type="password" autocomplete="off" required>
+        <button type="submit" class="form-button">Загрузить заказы</button>
+      </form>
+      <p class="orders-message" id="orders-message">Введите личный API-ключ из СДО, чтобы открыть историю.</p>
       <div class="table-wrap" id="orders-wrap">
         <table class="orders-table">
           <thead>
@@ -49,9 +54,9 @@
     <p>Позвонить нам <a href="tel:+70000000000">+7-000-000-00-00</a></p>
   </footer>
 
-  <script src="api.js"></script>
+  <script src="api.js?v=20261216"></script>
   <script src="notify.js"></script>
   <script src="modal.js"></script>
-  <script src="orders.js"></script>
+  <script src="orders.js?v=20261216"></script>
 </body>
 </html>

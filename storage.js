@@ -32,7 +32,8 @@ function restoreSelection() {
 
   CATEGORIES.forEach(function (category) {
     const found = dishes.find(function (dish) {
-      return dish.id === ids[category] && dish.category === category;
+      const id = ids[category];
+      return dish.category === category && (dish.id === id || 'menu:' + dish.name === id);
     });
     selected[category] = found || null;
   });

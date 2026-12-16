@@ -1,0 +1,302 @@
+[
+  {
+    "keyword": "gaspacho",
+    "name": "Гаспачо",
+    "category": "soup",
+    "count": "350 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/soups/gazpacho.jpg",
+    "kind": "veg",
+    "price": 195,
+    "id": "menu:Гаспачо"
+  },
+  {
+    "keyword": "mushroom-puree",
+    "name": "Грибной суп-пюре",
+    "category": "soup",
+    "count": "330 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/soups/mushroom_soup.jpg",
+    "kind": "veg",
+    "price": 185,
+    "id": "menu:Грибной суп-пюре"
+  },
+  {
+    "keyword": "norwegian",
+    "name": "Норвежский суп",
+    "category": "soup",
+    "count": "330 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/soups/norwegian_soup.jpg",
+    "kind": "fish",
+    "price": 270,
+    "id": "menu:Норвежский суп"
+  },
+  {
+    "keyword": "tom-yam",
+    "name": "Том ям с креветками",
+    "category": "soup",
+    "count": "500 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/soups/tomyam.jpg",
+    "kind": "fish",
+    "price": 650,
+    "id": "menu:Том ям с креветками"
+  },
+  {
+    "keyword": "ramen",
+    "name": "Рамен",
+    "category": "soup",
+    "count": "425 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/soups/ramen.jpg",
+    "kind": "meat",
+    "price": 375,
+    "id": "menu:Рамен"
+  },
+  {
+    "keyword": "chicken-soup",
+    "name": "Куриный суп",
+    "category": "soup",
+    "count": "350 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/soups/chicken_soup.jpg",
+    "kind": "meat",
+    "price": 330,
+    "id": "menu:Куриный суп"
+  },
+  {
+    "keyword": "fried-potatoes",
+    "name": "Жареная картошка с грибами",
+    "category": "main",
+    "count": "250 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/main_course/friedpotatoeswithmushrooms1.jpg",
+    "kind": "veg",
+    "price": 150,
+    "id": "menu:Жареная картошка с грибами"
+  },
+  {
+    "keyword": "pizza",
+    "name": "Пицца Маргарита",
+    "category": "main",
+    "count": "470 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/main_course/pizza.jpg",
+    "kind": "veg",
+    "price": 450,
+    "id": "menu:Пицца Маргарита"
+  },
+  {
+    "keyword": "lasagna",
+    "name": "Лазанья",
+    "category": "main",
+    "count": "310 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/main_course/lasagna.jpg",
+    "kind": "meat",
+    "price": 385,
+    "id": "menu:Лазанья"
+  },
+  {
+    "keyword": "chicken-cutlets",
+    "name": "Котлеты из курицы с картофельным пюре",
+    "category": "main",
+    "count": "280 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/main_course/chickencutletsandmashedpotatoes.jpg",
+    "kind": "meat",
+    "price": 225,
+    "id": "menu:Котлеты из курицы с картофельным пюре"
+  },
+  {
+    "keyword": "fish-cutlet",
+    "name": "Рыбная котлета с рисом и спаржей",
+    "category": "main",
+    "count": "270 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/main_course/fish_cutlet.jpg",
+    "kind": "fish",
+    "price": 320,
+    "id": "menu:Рыбная котлета с рисом и спаржей"
+  },
+  {
+    "keyword": "shrimp-pasta",
+    "name": "Паста с креветками",
+    "category": "main",
+    "count": "280 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/main_course/shrimp_pasta.jpg",
+    "kind": "fish",
+    "price": 340,
+    "id": "menu:Паста с креветками"
+  },
+  {
+    "keyword": "korean-salad",
+    "name": "Корейский салат с овощами и яйцом",
+    "category": "salad",
+    "count": "250 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/salads/korean_salad.jpg",
+    "kind": "veg",
+    "price": 330,
+    "id": "menu:Корейский салат с овощами и яйцом"
+  },
+  {
+    "keyword": "caprese",
+    "name": "Капрезе с моцареллой",
+    "category": "salad",
+    "count": "235 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/salads/caprese.jpg",
+    "kind": "veg",
+    "price": 350,
+    "id": "menu:Капрезе с моцареллой"
+  },
+  {
+    "keyword": "fries-caesar",
+    "name": "Картофель фри с соусом Цезарь",
+    "category": "salad",
+    "count": "235 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/salads/fries_caesar.jpg",
+    "kind": "veg",
+    "price": 280,
+    "id": "menu:Картофель фри с соусом Цезарь"
+  },
+  {
+    "keyword": "fries-ketchup",
+    "name": "Картофель фри с кетчупом",
+    "category": "salad",
+    "count": "235 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/salads/fries_ketchup.jpg",
+    "kind": "veg",
+    "price": 260,
+    "id": "menu:Картофель фри с кетчупом"
+  },
+  {
+    "keyword": "caesar",
+    "name": "Цезарь с цыпленком",
+    "category": "salad",
+    "count": "220 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/salads/caesar.jpg",
+    "kind": "meat",
+    "price": 370,
+    "id": "menu:Цезарь с цыпленком"
+  },
+  {
+    "keyword": "tuna-salad",
+    "name": "Салат с тунцом",
+    "category": "salad",
+    "count": "250 г",
+    "image": "https://r0zedka.github.io/food-construct-6/images/salads/tuna_salad.jpg",
+    "kind": "fish",
+    "price": 480,
+    "id": "menu:Салат с тунцом"
+  },
+  {
+    "keyword": "orange-juice",
+    "name": "Апельсиновый сок",
+    "category": "drink",
+    "count": "300 мл",
+    "image": "https://r0zedka.github.io/food-construct-6/images/beverages/orangejuice.jpg",
+    "kind": "cold",
+    "price": 120,
+    "id": "menu:Апельсиновый сок"
+  },
+  {
+    "keyword": "apple-juice",
+    "name": "Яблочный сок",
+    "category": "drink",
+    "count": "300 мл",
+    "image": "https://r0zedka.github.io/food-construct-6/images/beverages/applejuice.jpg",
+    "kind": "cold",
+    "price": 90,
+    "id": "menu:Яблочный сок"
+  },
+  {
+    "keyword": "carrot-juice",
+    "name": "Морковный сок",
+    "category": "drink",
+    "count": "300 мл",
+    "image": "https://r0zedka.github.io/food-construct-6/images/beverages/carrotjuice.jpg",
+    "kind": "cold",
+    "price": 110,
+    "id": "menu:Морковный сок"
+  },
+  {
+    "keyword": "cappuccino",
+    "name": "Капучино",
+    "category": "drink",
+    "count": "300 мл",
+    "image": "https://r0zedka.github.io/food-construct-6/images/beverages/cappuccino.jpg",
+    "kind": "hot",
+    "price": 180,
+    "id": "menu:Капучино"
+  },
+  {
+    "keyword": "green-tea",
+    "name": "Зеленый чай",
+    "category": "drink",
+    "count": "300 мл",
+    "image": "https://r0zedka.github.io/food-construct-6/images/beverages/greentea.jpg",
+    "kind": "hot",
+    "price": 100,
+    "id": "menu:Зеленый чай"
+  },
+  {
+    "keyword": "black-tea",
+    "name": "Черный чай",
+    "category": "drink",
+    "count": "300 мл",
+    "image": "https://r0zedka.github.io/food-construct-6/images/beverages/blacktea.jpg",
+    "kind": "hot",
+    "price": 90,
+    "id": "menu:Черный чай"
+  },
+  {
+    "keyword": "cheesecake",
+    "name": "Чизкейк",
+    "category": "dessert",
+    "count": "125 гр",
+    "image": "https://r0zedka.github.io/food-construct-6/images/desserts/cheesecake.jpg",
+    "kind": "small",
+    "price": 240,
+    "id": "menu:Чизкейк"
+  },
+  {
+    "keyword": "chocolate-cheesecake",
+    "name": "Шоколадный чизкейк",
+    "category": "dessert",
+    "count": "125 гр",
+    "image": "https://r0zedka.github.io/food-construct-6/images/desserts/choc_cheesecake.jpg",
+    "kind": "small",
+    "price": 260,
+    "id": "menu:Шоколадный чизкейк"
+  },
+  {
+    "keyword": "chocolate-cake",
+    "name": "Шоколадный торт",
+    "category": "dessert",
+    "count": "140 гр",
+    "image": "https://r0zedka.github.io/food-construct-6/images/desserts/choc_cake.jpg",
+    "kind": "small",
+    "price": 270,
+    "id": "menu:Шоколадный торт"
+  },
+  {
+    "keyword": "baklava",
+    "name": "Пахлава",
+    "category": "dessert",
+    "count": "300 гр",
+    "image": "https://r0zedka.github.io/food-construct-6/images/desserts/baklava.jpg",
+    "kind": "medium",
+    "price": 220,
+    "id": "menu:Пахлава"
+  },
+  {
+    "keyword": "donuts-3",
+    "name": "Пончики (3 штуки)",
+    "category": "dessert",
+    "count": "350 гр",
+    "image": "https://r0zedka.github.io/food-construct-6/images/desserts/donuts3.jpg",
+    "kind": "medium",
+    "price": 410,
+    "id": "menu:Пончики (3 штуки)"
+  },
+  {
+    "keyword": "donuts-6",
+    "name": "Пончики (6 штук)",
+    "category": "dessert",
+    "count": "700 гр",
+    "image": "https://r0zedka.github.io/food-construct-6/images/desserts/donuts6.jpg",
+    "kind": "large",
+    "price": 650,
+    "id": "menu:Пончики (6 штук)"
+  }
+]

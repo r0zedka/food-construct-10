@@ -48,7 +48,7 @@ function getOrderDishes(order) {
       return;
     }
     const dish = dishes.find(function (candidate) {
-      return candidate.id === id;
+      return String(candidate.id) === String(id);
     });
     result.push({ label: item.label, id: id, dish: dish });
   });
@@ -56,9 +56,9 @@ function getOrderDishes(order) {
 }
 
 function getOrderTotal(order) {
-  return getOrderDishes(order).reduce(function (sum, item) {
-    return sum + (item.dish ? item.dish.price : 0);
-  }, 0);
+  const items = getOrderDishes(order);
+  if (!items.length || items.some(item => !item.dish)) return 'Недоступна';
+  return items.reduce((sum, item) => sum + item.dish.price, 0) + '₽';
 }
 
 function dishName(item) {
@@ -117,7 +117,7 @@ function renderOrders() {
       createCell(index + 1),
       createCell(formatDate(order.created_at)),
       createCell(names, 'composition'),
-      createCell(getOrderTotal(order) + '₽'),
+      createCell(getOrderTotal(order)),
       createCell(deliveryText(order)),
       actions
     );
@@ -172,7 +172,7 @@ function createCompositionBlock(order) {
   });
   const total = document.createElement('p');
   total.className = 'modal-total';
-  total.textContent = 'Стоимость: ' + getOrderTotal(order) + '₽';
+  total.textContent = 'Стоимость: ' + getOrderTotal(order);
   block.append(total);
   return block;
 }
@@ -278,9 +278,19 @@ function openEditModal(order) {
       showNotification('Укажите корректный email');
       return;
     }
-    if (deliveryType === 'by_time' && !values.delivery_time) {
+    if (deliveryType === 'by_time' && !timeInput.value) {
       showNotification('Укажите время доставки');
       return;
+    }
+    const previousTime = String(order.delivery_time || '').slice(0, 5);
+    if (deliveryType === 'by_time' && (order.delivery_type !== 'by_time' || previousTime !== timeInput.value)) {
+      const currentTime = new Intl.DateTimeFormat('ru-RU', {
+        timeZone: 'Europe/Moscow', hour: '2-digit', minute: '2-digit'
+      }).format(new Date());
+      if (!timeInput.checkValidity() || timeInput.value < currentTime) {
+        showNotification('Укажите время с 7:00 до 23:00 по Москве с шагом в 5 минут, не раньше текущего');
+        return;
+      }
     }
 
     const changes = {};
@@ -366,8 +376,31 @@ ordersBody.addEventListener('click', function (event) {
 
 ordersWrap.style.display = 'none';
 
-refreshOrders().catch(function (error) {
-  console.error(error);
-  ordersMessage.textContent = 'Не удалось загрузить заказы.';
-  showNotification('Не удалось загрузить заказы: ' + error.message);
+const accessForm = document.querySelector('#orders-access-form');
+const keyInput = document.querySelector('#orders-key');
+const loadButton = accessForm.querySelector('button');
+
+async function showOrderHistory() {
+  ordersWrap.style.display = 'none';
+  ordersMessage.style.display = 'block';
+  ordersMessage.textContent = 'Загрузка заказов…';
+  loadButton.disabled = true;
+  try {
+    await refreshOrders();
+  } catch (error) {
+    ordersMessage.textContent = 'Не удалось загрузить заказы. ' + error.message;
+  } finally {
+    loadButton.disabled = false;
+  }
+}
+
+accessForm.addEventListener('submit', function (event) {
+  event.preventDefault();
+  const key = keyInput.value.trim();
+  if (!key) return;
+  setOrderKey(key);
+  keyInput.value = '';
+  showOrderHistory();
 });
+
+if (getOrderKey()) showOrderHistory();
